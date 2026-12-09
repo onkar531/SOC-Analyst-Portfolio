@@ -24,11 +24,11 @@ The investigation focused on identifying the destination domain, analyzing proxy
 
 | Field | Value |
 |---|---|
-| Source IP | 172.16.17.49 |
+| Source IP | REDACTED_INTERNAL_IP |
 | Destination IP | 91.189.114.8 |
 | Destination Port | 80 |
-| Username | ellie |
-| Source Hostname | EmilyComp |
+| Username | REDACTED_USER |
+| Source Hostname |REDACTED_HOST |
 | User Agent | Chrome 79.0.3945.88 |
 | Device Action | Allowed |
 | Domain | mogagrocol.ru |
@@ -49,7 +49,7 @@ The source IP was searched in LetsDefend Log Management.
 
 The investigation identified a proxy event:
 
-- Source IP: 172.16.17.49
+- Source IP: REDACTED_INTERNAL_IP
 - Destination IP: 91.189.114.8
 - Destination Port: 80
 - Event Type: Proxy
